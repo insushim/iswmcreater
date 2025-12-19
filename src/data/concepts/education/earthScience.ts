@@ -1,0 +1,273 @@
+import { Concept } from '@/types';
+
+export const earthScienceExperiments: Concept[] = [
+  // 3-4학년 지구과학 실험
+  {
+    id: 'earth-weather-3',
+    name: '날씨 관측소',
+    description:
+      '다양한 날씨 현상을 관찰하고 날씨 요소를 측정하는 방법을 학습합니다.',
+    category: 'education',
+    tags: ['지구과학', '날씨', '기온', '3학년'],
+    difficulty: 'easy',
+    features: [
+      '날씨 관측 장비 시뮬레이션',
+      '구름 종류 관찰',
+      '기온/습도 측정',
+      '날씨 예보 체험',
+    ],
+    minecraftVersion: '1.21',
+    estimatedBuildTime: 25,
+    playerCount: { min: 1, max: 30 },
+    curriculum: {
+      subject: '과학',
+      grade: 3,
+      unit: '날씨와 우리 생활',
+      achievement: '[4과11-01] 날씨의 변화를 관찰하고, 기온, 바람, 구름, 비 등의 날씨 요소를 측정할 수 있다.',
+    },
+  },
+  {
+    id: 'earth-seasons-3',
+    name: '사계절의 변화',
+    description:
+      '계절에 따른 자연의 변화를 관찰하고, 계절 변화의 원인을 탐구합니다.',
+    category: 'education',
+    tags: ['지구과학', '계절', '자연', '3학년'],
+    difficulty: 'easy',
+    features: [
+      '봄/여름/가을/겨울 바이옴',
+      '계절별 식물 변화',
+      '계절별 동물 행동',
+      '지구 공전 시뮬레이션',
+    ],
+    minecraftVersion: '1.21',
+    estimatedBuildTime: 35,
+    playerCount: { min: 1, max: 30 },
+    curriculum: {
+      subject: '과학',
+      grade: 3,
+      unit: '지구와 달',
+      achievement: '[4과12-01] 계절에 따라 달라지는 동식물의 모습을 관찰하고 이를 설명할 수 있다.',
+    },
+  },
+  {
+    id: 'earth-rock-4',
+    name: '암석과 광물 박물관',
+    description:
+      '여러 가지 암석과 광물을 관찰하고 분류합니다. 화성암, 퇴적암, 변성암의 특징을 학습합니다.',
+    category: 'education',
+    tags: ['지구과학', '암석', '광물', '4학년'],
+    difficulty: 'normal',
+    features: [
+      '암석 전시관',
+      '광물 채굴 체험',
+      '암석 순환 과정',
+      '암석 분류 퀴즈',
+    ],
+    minecraftVersion: '1.21',
+    estimatedBuildTime: 30,
+    playerCount: { min: 1, max: 30 },
+    curriculum: {
+      subject: '과학',
+      grade: 4,
+      unit: '지층과 화석',
+      achievement: '[4과13-01] 여러 가지 암석을 관찰하고 화강암과 현무암, 사암과 석회암, 편마암과 대리암의 특징을 비교할 수 있다.',
+    },
+  },
+  {
+    id: 'earth-strata-4',
+    name: '지층 탐험대',
+    description:
+      '지층이 만들어지는 과정을 탐구하고, 화석을 발굴하는 체험을 합니다.',
+    category: 'education',
+    tags: ['지구과학', '지층', '화석', '4학년'],
+    difficulty: 'normal',
+    features: [
+      '지층 형성 시뮬레이션',
+      '화석 발굴 체험',
+      '고대 생물 복원',
+      '지질 시대 여행',
+    ],
+    minecraftVersion: '1.21',
+    estimatedBuildTime: 40,
+    playerCount: { min: 1, max: 30 },
+    curriculum: {
+      subject: '과학',
+      grade: 4,
+      unit: '지층과 화석',
+      achievement: '[4과13-02] 지층이 쌓이는 순서와 화석의 생성 과정을 설명할 수 있다.',
+    },
+  },
+
+  // 5-6학년 지구과학 실험
+  {
+    id: 'earth-solar-system-5',
+    name: '태양계 탐험',
+    description:
+      '태양계의 구성원인 행성들의 특징을 탐구하고, 행성들의 크기와 거리를 비교합니다.',
+    category: 'education',
+    tags: ['지구과학', '태양계', '행성', '5학년'],
+    difficulty: 'hard',
+    features: [
+      '태양계 스케일 모형',
+      '각 행성 탐험',
+      '행성 크기/거리 비교',
+      '우주선 여행 시뮬레이션',
+    ],
+    minecraftVersion: '1.21',
+    estimatedBuildTime: 60,
+    playerCount: { min: 1, max: 30 },
+    curriculum: {
+      subject: '과학',
+      grade: 5,
+      unit: '태양계와 별',
+      achievement: '[6과15-01] 태양계 행성의 상대적인 크기와 거리를 비교하여 태양계의 구조를 설명할 수 있다.',
+    },
+  },
+  {
+    id: 'earth-moon-phases-5',
+    name: '달의 위상 변화',
+    description:
+      '달의 모양이 변하는 이유를 탐구하고, 달의 위상 변화를 관찰합니다.',
+    category: 'education',
+    tags: ['지구과학', '달', '위상', '5학년'],
+    difficulty: 'normal',
+    features: [
+      '달의 위상 변화 시뮬레이션',
+      '월식/일식 체험',
+      '달 표면 탐험',
+      '조석 현상 관찰',
+    ],
+    minecraftVersion: '1.21',
+    estimatedBuildTime: 35,
+    playerCount: { min: 1, max: 30 },
+    curriculum: {
+      subject: '과학',
+      grade: 5,
+      unit: '지구와 달의 운동',
+      achievement: '[6과16-01] 달의 위상 변화를 관찰하고 그 원인을 지구와 달의 운동으로 설명할 수 있다.',
+    },
+  },
+  {
+    id: 'earth-volcano-5',
+    name: '화산 연구소',
+    description:
+      '화산 활동의 원인과 화산이 분출할 때 나오는 물질을 탐구합니다.',
+    category: 'education',
+    tags: ['지구과학', '화산', '지진', '5학년'],
+    difficulty: 'hard',
+    features: [
+      '화산 폭발 시뮬레이션',
+      '마그마 이동 관찰',
+      '화산 지형 생성',
+      '화산 분출물 분석',
+    ],
+    minecraftVersion: '1.21',
+    estimatedBuildTime: 45,
+    playerCount: { min: 1, max: 30 },
+    curriculum: {
+      subject: '과학',
+      grade: 5,
+      unit: '화산과 지진',
+      achievement: '[6과17-01] 화산 활동이 일어나는 원인을 알고, 화산 활동으로 나타나는 다양한 현상을 설명할 수 있다.',
+    },
+  },
+  {
+    id: 'earth-earthquake-5',
+    name: '지진 대피 훈련',
+    description:
+      '지진이 발생하는 원인을 알고, 지진에 대비하는 방법을 학습합니다.',
+    category: 'education',
+    tags: ['지구과학', '지진', '안전', '5학년'],
+    difficulty: 'normal',
+    features: [
+      '지진 발생 시뮬레이션',
+      '지진 대피 훈련',
+      '내진 설계 건물 만들기',
+      '지진 규모와 세기 비교',
+    ],
+    minecraftVersion: '1.21',
+    estimatedBuildTime: 35,
+    playerCount: { min: 1, max: 30 },
+    curriculum: {
+      subject: '과학',
+      grade: 5,
+      unit: '화산과 지진',
+      achievement: '[6과17-02] 지진의 발생 원인을 알고 지진 발생 시 안전하게 대피하는 방법을 익힐 수 있다.',
+    },
+  },
+  {
+    id: 'earth-climate-6',
+    name: '기후 변화 연구소',
+    description:
+      '기후와 날씨의 차이를 이해하고, 기후 변화의 원인과 영향을 탐구합니다.',
+    category: 'education',
+    tags: ['지구과학', '기후', '환경', '6학년'],
+    difficulty: 'hard',
+    features: [
+      '기후대별 환경 체험',
+      '온실 효과 시뮬레이션',
+      '빙하 녹음 관찰',
+      '기후 변화 대응 미션',
+    ],
+    minecraftVersion: '1.21',
+    estimatedBuildTime: 50,
+    playerCount: { min: 1, max: 30 },
+    curriculum: {
+      subject: '과학',
+      grade: 6,
+      unit: '날씨와 우리 생활',
+      achievement: '[6과18-01] 날씨와 기후의 차이를 이해하고 기후 변화의 영향과 대응 방법을 탐구할 수 있다.',
+    },
+  },
+  {
+    id: 'earth-water-cycle-6',
+    name: '물의 순환',
+    description:
+      '지구상에서 물이 순환하는 과정을 탐구합니다. 증발, 응결, 강수의 과정을 시각화합니다.',
+    category: 'education',
+    tags: ['지구과학', '물', '순환', '6학년'],
+    difficulty: 'normal',
+    features: [
+      '물의 순환 시뮬레이션',
+      '구름 형성 과정',
+      '비/눈 내리기 체험',
+      '수자원 관리 게임',
+    ],
+    minecraftVersion: '1.21',
+    estimatedBuildTime: 35,
+    playerCount: { min: 1, max: 30 },
+    curriculum: {
+      subject: '과학',
+      grade: 6,
+      unit: '물의 여행',
+      achievement: '[6과19-01] 물이 지표면과 대기 사이를 순환하는 과정을 설명할 수 있다.',
+    },
+  },
+  {
+    id: 'earth-stars-6',
+    name: '별과 우주 탐험',
+    description:
+      '별의 특성과 별자리를 탐구하고, 우주의 광대함을 체험합니다.',
+    category: 'education',
+    tags: ['지구과학', '별', '우주', '6학년'],
+    difficulty: 'hard',
+    features: [
+      '계절별 별자리 관측',
+      '별의 밝기와 색깔',
+      '은하계 탐험',
+      '우주 공간 시뮬레이션',
+    ],
+    minecraftVersion: '1.21',
+    estimatedBuildTime: 55,
+    playerCount: { min: 1, max: 30 },
+    curriculum: {
+      subject: '과학',
+      grade: 6,
+      unit: '태양계와 별',
+      achievement: '[6과15-02] 별의 특성을 탐구하고 북극성과 계절별 대표 별자리를 찾을 수 있다.',
+    },
+  },
+];
+
+export default earthScienceExperiments;
